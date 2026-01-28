@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>ARoth Pizza Order Form</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+
+        <h1>Pizza Order Placing Form</h1>
+
+        <form>
+            <h2>Contact Information</h2>
+
+            Name: <input type="text" name="name" required> <br><br>
+            Phone: <input type="tel" name="phone" required> <br><br>
+            Email: <input type="email" name="email" required> <br><br>
+
+            <h2>Select Pizza Size</h2>
+            Pizza Size: 
+            <select name="size" required>
+                <option value="">--Select Size--</option>
+                <option value="Island Size">Island Size</option>
+                <option value="Small">Small</option>
+                <option value="Medium">Medium</option>
+                <option value="Large">Large</option>
+                <option value="Extra Large">Extra Large</option>
+                <option value="Obesseria Extreme">Obesseria Extreme</option>
+            </select>
+            <br><br>
+
+            <h2>Select Sauce</h2>
+                <input type="radio" name="sauce" value="marinara" required> Marinara<br>
+                <input type="radio" name="sauce" value="garlic sauce" required> Garlic Sauce<br>
+                <input type="radio" name="sauce" value="none" required> No Sauce<br><br>
+
+            <h2>Select Toppings</h2>
+                <input type="checkbox" name="topping1" value="pepperoni">Pepperoni 
+                <input type="checkbox" name="topping2" value="sausage">Sausage<br>
+                <input type="checkbox" name="topping3" value="mushroom">Mushroom 
+                <input type="checkbox" name="topping4" value="pineapple">Pineapple<br>
+                <input type="checkbox" name="topping5" value="peppers">Peppers 
+                <input type="checkbox" name="topping6" value="onions">Onions<br><br>
+
+            <h2>Additional Instructions</h2>
+            <textarea name="instructions" rows="4" cols="30">Add Instructions here</textarea><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+
+        <br><br>
+
+        <h2>List of My Favorite Games</h2>
+            <table border="1">
+            <thead>
+                <tr>
+                <th>Developer</th>
+                <th>Title</th>
+                <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                <td rowspan="8">Bethesda</td>
+                <td>TES: Skyrim</td>
+                <td>2011</td>
+                </tr>
+                <tr>
+                <td>TES: Skyrim</td>
+                <td>2013</td>
+                </tr>
+                <tr>
+                <td>TES: Skyrim</td>
+                <td>2016</td>
+                </tr>
+                <tr>
+                <td>TES: Skyrim</td>
+                <td>2017</td>
+                </tr>
+                <tr>
+                <td>TES: Skyrim</td>
+                <td>2018</td>
+                </tr>
+                <tr>
+                <td>TES: Skyrim</td>
+                <td>2018</td>
+                </tr>
+                <tr>
+                <td>TES: Skyrim</td>
+                <td>2021</td>
+                </tr>
+                <tr>
+                <td>TES: Skyrim</td>
+                <td>2025</td>
+                </tr>
+                <tr>
+                <td>Arrowhead Game Studios</td>
+                <td>Helldivers 2</td>
+                <td>2024</td>
+                </tr>
+                <tr>
+                <td colspan="3">Count: 9 (2)</td>
+                </tr>
+            </tbody>
+            </table>
+
+    </body>
+</html>
